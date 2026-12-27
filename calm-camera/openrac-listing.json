@@ -1,0 +1,19 @@
+{
+  "description": "A modern third-person camera made against motion sickness: turned only by the right stick, steady through wrench swings, jumps and falls. Walls in front of Ratchet turn translucent instead of pushing the camera in. Replaces Modern Controls.",
+  "tags": [
+    "camera",
+    "controls",
+    "accessibility"
+  ],
+  "impact": [
+    "gameplay"
+  ],
+  "suggests": [
+    "shoulder-aim",
+    "wrench-run"
+  ],
+  "links": {
+    "bugs": "https://github.com/xaviervalette/xvalette-mods/issues"
+  },
+  "aiAssisted": true
+}

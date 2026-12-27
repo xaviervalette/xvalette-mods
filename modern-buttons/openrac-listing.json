@@ -1,0 +1,18 @@
+{
+  "description": "The buttons of a recent shooter, on foot: L2 aims, R2 fires, Square is the wrench, L1 held opens the quick select, R1 tapped changes between the wrench and the last weapon. The aiming itself comes from Shoulder Aim and Wrench on the Run.",
+  "tags": [
+    "controls",
+    "qol"
+  ],
+  "impact": [
+    "gameplay"
+  ],
+  "recommends": [
+    "shoulder-aim",
+    "wrench-run"
+  ],
+  "links": {
+    "bugs": "https://github.com/xaviervalette/xvalette-mods/issues"
+  },
+  "aiAssisted": true
+}

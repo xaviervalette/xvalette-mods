@@ -1,0 +1,23 @@
+{
+  "format": 2,
+  "id": "lieutenant-boss",
+  "name": "Lieutenant Boss",
+  "version": "0.14.1",
+  "author": "xaviervalette",
+  "description": "Drek's lieutenant on Eudora no longer runs away: he holds the back of the room, and the infobot only comes out once he is down. Three phases, attacks that can all be read and avoided, and a reward. The adventure goes on whether you win, lose or leave.",
+  "homepage": "https://github.com/xaviervalette/xvalette-mods/tree/main/lieutenant-boss",
+  "license": "GPL-3.0-or-later",
+  "api": "1.42",
+  "games": { "rac1": ["ntsc"] },
+  "assets": "assets",
+  "hooks": ["rac1.combat.get_hit"],
+  "settings": [
+    { "key": "enabled", "name": "Lieutenant Boss", "type": "bool", "default": true,
+      "description": "Off: Eudora is as in the original, and he is never fought." },
+    { "key": "difficulty", "name": "Difficulty", "type": "choice", "default": "hard",
+      "choices": [ { "value": "easy", "name": "Easy" }, { "value": "hard", "name": "Hard" }, { "value": "brutal", "name": "Brutal" } ],
+      "description": "His health, how long his warnings last, how many robots he calls, and the reward." },
+    { "key": "rematch", "name": "Fight him again", "type": "bool", "default": false,
+      "description": "Beaten, he is back each time you come to Eudora, for a smaller reward." }
+  ]
+}

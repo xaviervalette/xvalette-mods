@@ -3,3 +3,6 @@
 *.zip binary
 *.png binary
 *.glb binary
+*.jpg binary
+*.wav binary
+*.rgba binary

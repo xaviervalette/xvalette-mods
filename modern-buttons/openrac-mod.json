@@ -1,0 +1,17 @@
+{
+  "format": 2,
+  "id": "modern-buttons",
+  "name": "Modern Buttons",
+  "version": "0.2.0",
+  "author": "xaviervalette",
+  "description": "On foot: L2 aims, R2 fires, taking the last weapon out if the wrench is in hand, Square is the wrench, L1 held opens the quick select, R1 tapped changes between the wrench and the last weapon and held crouches, R3 held looks around. The aiming itself is Shoulder Aim's and Wrench on the Run's.",
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/xaviervalette/xvalette-mods/tree/main/modern-buttons",
+  "api": "1.42",
+  "games": { "rac1": ["ntsc"] },
+  "load": { "before": ["weapon-wheel-pause", "rac1-enhanced-movement", "lock-strafe", "calm-camera", "shoulder-aim", "wrench-run"] },
+  "settings": [
+    { "key": "enabled", "name": "Modern Buttons", "type": "bool", "default": true,
+      "description": "Off: the game's own buttons. L2 still aims." }
+  ]
+}

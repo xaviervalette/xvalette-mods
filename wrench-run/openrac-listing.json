@@ -1,0 +1,30 @@
+{
+  "description": "Hold L2 with the wrench in hand to aim it with a reticle while running, then throw it with Square, on the ground or in the air. It comes back to Ratchet wherever he is.",
+  "tags": [
+    "gameplay",
+    "controls"
+  ],
+  "impact": [
+    "gameplay"
+  ],
+  "recommends": [
+    "calm-camera",
+    "rac1-enhanced-movement"
+  ],
+  "suggests": [
+    "modern-buttons",
+    "shoulder-aim"
+  ],
+  "media": {
+    "screenshots": [
+      {
+        "src": "screenshots/reticle.jpg",
+        "caption": "Aiming the wrench on the move, with Calm Camera"
+      }
+    ]
+  },
+  "links": {
+    "bugs": "https://github.com/xaviervalette/xvalette-mods/issues"
+  },
+  "aiAssisted": true
+}

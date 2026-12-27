@@ -1,14 +1,14 @@
-# Calm Camera, a mod for OpenRAC's native port (built as the mod SDK's template does).
+# Mods for OpenRAC's native port, one folder each (built as the mod SDK's template does).
 #
 #   python3 tools/fetch_sdk.py                     # the SDK sdk.lock pins, into .sdk/
 #   cmake -S . -B build -G Ninja
 #   cmake --build build
-#   python3 .sdk/openrac-mod-sdk-*/tools/package_mod.py build/package/calm_camera   # dist/calm-camera-0.2.0-<platform>.zip
+#   python3 .sdk/openrac-mod-sdk-*/tools/package_mod.py build/package/*   # dist/<id>-<version>-<platform>.zip
 #
-# Push a tag v0.2.0 and the workflow (.github/workflows/build.yml) publishes the release the
-# launcher installs from.
+# Push a tag <id>-v<version> and the workflow (.github/workflows/build.yml) publishes that mod's
+# release, which the launcher installs from.
 cmake_minimum_required(VERSION 3.20)
-project(calm_camera LANGUAGES C CXX)
+project(xvalette_mods LANGUAGES C CXX)
 
 # The SDK: the release sdk.lock pins (tools/fetch_sdk.py puts it in .sdk/); OPENRAC_SDK=<dir> (an
 # unpacked SDK, or sdk/ in a checkout of OpenRAC) or OpenRACMod_DIR=<dir>/cmake for another.
@@ -27,4 +27,12 @@ if(NOT OpenRACMod_DIR)
 endif()
 find_package(OpenRACMod 1.20 REQUIRED)
 
-openrac_add_mod(calm_camera MANIFEST openrac-mod.json SOURCES src/calm_camera.cpp)
+# Every mod openrac-mods.json lists.
+file(READ "${CMAKE_CURRENT_SOURCE_DIR}/openrac-mods.json" index)
+set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS openrac-mods.json)
+string(JSON count LENGTH "${index}" mods)
+math(EXPR last "${count} - 1")
+foreach(i RANGE ${last})
+  string(JSON folder GET "${index}" mods ${i})
+  add_subdirectory(${folder})
+endforeach()

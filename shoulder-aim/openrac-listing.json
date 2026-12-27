@@ -1,0 +1,31 @@
+{
+  "description": "Hold L2 with a weapon out: the camera comes over Ratchet's shoulder and the shots go to the reticle. A ring on the ground shows where thrown weapons land. Needs Calm Camera.",
+  "tags": [
+    "gameplay",
+    "controls",
+    "camera"
+  ],
+  "impact": [
+    "gameplay",
+    "touches-saves"
+  ],
+  "recommends": [
+    "rac1-enhanced-movement"
+  ],
+  "suggests": [
+    "modern-buttons",
+    "wrench-run"
+  ],
+  "media": {
+    "screenshots": [
+      {
+        "src": "screenshots/ground-ring.jpg",
+        "caption": "The ring shows where a thrown weapon will land"
+      }
+    ]
+  },
+  "links": {
+    "bugs": "https://github.com/xaviervalette/xvalette-mods/issues"
+  },
+  "aiAssisted": true
+}

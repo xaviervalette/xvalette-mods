@@ -1,0 +1,34 @@
+{
+  "description": "Drek's lieutenant on Eudora no longer runs away: he holds the back of the room, and the infobot only comes out once he is down. Three phases, attacks that can all be read and avoided, and a reward. The adventure goes on whether you win, lose or leave.",
+  "tags": [
+    "gameplay"
+  ],
+  "impact": [
+    "gameplay",
+    "touches-saves"
+  ],
+  "media": {
+    "screenshots": [
+      {
+        "src": "screenshots/phase-1.jpg",
+        "caption": "Phase 1: a line of blasts, step aside"
+      },
+      {
+        "src": "screenshots/shield.jpg",
+        "caption": "Phase 2: his shield and the saw robots he calls"
+      },
+      {
+        "src": "screenshots/phase-3.jpg",
+        "caption": "Phase 3: he overheats"
+      },
+      {
+        "src": "screenshots/infobot.jpg",
+        "caption": "Beaten: the infobot comes out"
+      }
+    ]
+  },
+  "links": {
+    "bugs": "https://github.com/xaviervalette/xvalette-mods/issues"
+  },
+  "aiAssisted": true
+}
