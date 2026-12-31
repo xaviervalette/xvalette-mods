@@ -1,5 +1,9 @@
 # Calm Camera
 
+[![Video of Calm Camera](video/preview.webp)](video/calm-camera.mp4)
+
+[Watch the video, with sound](video/calm-camera.mp4)
+
 A modern third-person camera for Ratchet & Clank on [OpenRAC](https://github.com/OpenRAC/OpenRAC), made against motion sickness.
 
 - **Only the right stick turns it.** Running sideways no longer swings the view, and the camera stops when you let go, without swinging back.

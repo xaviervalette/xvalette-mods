@@ -1,5 +1,9 @@
 # Lieutenant Boss
 
+[![Video of Lieutenant Boss](video/preview.webp)](video/lieutenant-boss.mp4)
+
+[Watch the video, with sound](video/lieutenant-boss.mp4)
+
 For OpenRAC 1.2.0 or later (mod API 1.42), Ratchet & Clank, NTSC-U, macOS on Apple silicon.
 
 Drek's robot lieutenant on Eudora no longer runs away. The original scene is cut at the end of

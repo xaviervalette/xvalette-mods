@@ -1,5 +1,9 @@
 # Modern Buttons
 
+[![Video of Modern Buttons](video/preview.webp)](video/modern-buttons.mp4)
+
+[Watch the video, with sound](video/modern-buttons.mp4)
+
 For the NTSC-U Ratchet & Clank on OpenRAC (mod API 1.42). On foot only: menus, vehicles and Clank keep the game's buttons.
 
 | Button | Xbox | What it does |

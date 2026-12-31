@@ -1,5 +1,9 @@
 # Shoulder Aim
 
+[![Video of Shoulder Aim](video/preview.webp)](video/shoulder-aim.mp4)
+
+[Watch the video, with sound](video/shoulder-aim.mp4)
+
 Aims the weapons of Ratchet & Clank with a reticle, from over his shoulder.
 
 - **Hold L2 with a weapon out**: the camera comes over Ratchet's shoulder.

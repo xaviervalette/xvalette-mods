@@ -1,5 +1,9 @@
 # Wrench on the Run
 
+[![Video of Wrench on the Run](video/preview.webp)](video/wrench-run.mp4)
+
+[Watch the video, with sound](video/wrench-run.mp4)
+
 Throws the wrench on the move in Ratchet & Clank, where the game holds Ratchet still.
 
 - **Hold L2 with the wrench in hand**: a reticle shows where it would go, and Ratchet stays free to move.

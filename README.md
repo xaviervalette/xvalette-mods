@@ -1,5 +1,9 @@
 # xvalette-mods
 
+[![Video of the five mods](video/preview.webp)](video/xvalette-mods.mp4)
+
+[Watch the video, with sound](video/xvalette-mods.mp4)
+
 Mods for the first Ratchet & Clank on [OpenRAC](https://github.com/OpenRAC/OpenRAC). Each one installs, updates and turns off on its own.
 
 | Mod | What it does | Needs |
