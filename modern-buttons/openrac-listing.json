@@ -11,6 +11,18 @@
     "shoulder-aim",
     "wrench-run"
   ],
+  "media": {
+    "screenshots": [
+      {
+        "src": "screenshots/quick-select.jpg",
+        "caption": "LB held opens the quick select"
+      },
+      {
+        "src": "screenshots/aim-fire.jpg",
+        "caption": "LT aims and RT fires, with Shoulder Aim"
+      }
+    ]
+  },
   "links": {
     "bugs": "https://github.com/xaviervalette/xvalette-mods/issues"
   },

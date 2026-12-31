@@ -12,6 +12,18 @@
     "shoulder-aim",
     "wrench-run"
   ],
+  "media": {
+    "screenshots": [
+      {
+        "src": "screenshots/turning.jpg",
+        "caption": "Same run: the game's camera swings with every turn, Calm Camera stays where you left it"
+      },
+      {
+        "src": "screenshots/jump.jpg",
+        "caption": "Jumps and wrench swings no longer move the view"
+      }
+    ]
+  },
   "links": {
     "bugs": "https://github.com/xaviervalette/xvalette-mods/issues"
   },

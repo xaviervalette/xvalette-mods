@@ -18,6 +18,10 @@
   "media": {
     "screenshots": [
       {
+        "src": "screenshots/compare.jpg",
+        "caption": "Stop and crouch to throw, against throwing on the run"
+      },
+      {
         "src": "screenshots/reticle.jpg",
         "caption": "Aiming the wrench on the move, with Calm Camera"
       }

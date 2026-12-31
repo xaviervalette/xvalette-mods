@@ -19,6 +19,14 @@
   "media": {
     "screenshots": [
       {
+        "src": "screenshots/compare.jpg",
+        "caption": "First-person aiming, standing still, against aiming over the shoulder on the run"
+      },
+      {
+        "src": "screenshots/next-target.jpg",
+        "caption": "On to the next robot without stopping"
+      },
+      {
         "src": "screenshots/ground-ring.jpg",
         "caption": "The ring shows where a thrown weapon will land"
       }
